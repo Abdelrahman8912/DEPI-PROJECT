@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { fetchAnalytics } from "../api.js";
+import AppHeader from "../components/AppHeader.jsx";
 import Dashboard from "../components/Dashboard.jsx";
 
 export default function AdminPage() {
@@ -35,10 +36,7 @@ export default function AdminPage() {
 
   return (
     <div className="page wide">
-      <header>
-        <h1>SouqSmart Admin</h1>
-        <a href="#/">Back to the shop</a>
-      </header>
+      <AppHeader active="dashboard" title="SouqSmart Admin" />
 
       {!data && (
         <form className="login" onSubmit={(event) => { event.preventDefault(); load(typedPassword); }}>

@@ -27,6 +27,10 @@ export function sendChatMessage(sessionId, message) {
   });
 }
 
+export function fetchProducts() {
+  return request("/products");
+}
+
 export function fetchAnalytics(adminPassword) {
   return request("/analytics", { headers: { "X-Admin-Password": adminPassword } });
 }

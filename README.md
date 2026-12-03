@@ -49,14 +49,17 @@ then a price check) -> log (`monitoring.py`).
 embeddings, so they need no internet, key or server.
 `python scripts/measure_cache.py` measures the cache speed-up against a running API.
 
-## run front end
+## Frontend
 
-`cd frontend && npm install && npm run dev`
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-## souqsmart page
+- Catalog: `http://localhost:5173/`
+- Chat: `http://localhost:5173/#/chat`
+- Admin dashboard: `http://localhost:5173/#/admin`
 
-run at `http://localhost:5173/`
-
-## admin page
-
-run at `http://localhost:5173/#/admin`
+Architecture exports: [diagram source](docs/architecture.md), [HTML](docs/architecture.html),
+[SVG image](docs/architecture.svg), and [PNG image](docs/architecture.png).
